@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-croissant-scitt-provenance"
+version = "1.0.0"
+description = "MLCommons Croissant 1.1 (W3C PROV-O), IETF SCITT Merkle Receipts & HTTP 402 (x402) Agentic Gateway SDK + MCP"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Eng. Nadeem Mohamed Badr El-Din", email = "hi@nadeembadr.com"}]
+[tool.setuptools.packages.find]
+where = ["src"]

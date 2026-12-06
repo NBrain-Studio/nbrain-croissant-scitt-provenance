@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-croissant-scitt-provenance",
+  "description": "MLCommons Croissant 1.1 PROV-O dataset metadata, IETF SCITT Merkle receipts & HTTP x402 MCP",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-croissant-scitt-provenance",
+    "source": "github"
+  },
+  "websiteUrl": "https://nbra.in/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nbra.in/mcp"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "NBrain MLCommons Croissant 1.1 (W3C PROV-O), IETF SCITT & HTTP 402 (x402) Provenance Kit + MCP",
+  "description": "Zero-dependency Python toolkit & MCP server generating MLCommons Croissant 1.1 JSON-LD with W3C PROV-O lineage, RFC 9162 / IETF SCITT Merkle transparency inclusion receipts, and HTTP 402 (x402) agentic data-gateway challenges.",
+  "codeRepository": "https://github.com/NBrain-Studio/nbrain-croissant-scitt-provenance",
+  "programmingLanguage": "Python",
+  "license": "https://spdx.org/licenses/MIT",
+  "version": "1.0.0",
+  "datePublished": "2026-12-06",
+  "keywords": [
+    "croissant",
+    "mlcommons",
+    "scitt",
+    "x402",
+    "provenance",
+    "json-ld",
+    "merkle-tree",
+    "mcp",
+    "nbrain"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "givenName": "Nadeem Mohamed",
+      "familyName": "Badr El-Din",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBrain Unified Ecosystem (nbra.in)",
+        "url": "https://nbra.in/"
+      }
+    }
+  ]
+}

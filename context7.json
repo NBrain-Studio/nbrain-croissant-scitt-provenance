@@ -1,0 +1,19 @@
+{
+  "projectTitle": "NBrain MLCommons Croissant 1.1 (W3C PROV-O), IETF SCITT & HTTP 402 (x402) Provenance Kit + MCP",
+  "description": "Zero-dependency Python toolkit & MCP server generating MLCommons Croissant 1.1 JSON-LD with W3C PROV-O lineage, RFC 9162 / IETF SCITT Merkle transparency inclusion receipts, and HTTP 402 (x402) agentic data-gateway challenges.",
+  "folders": [
+    "src",
+    "paper",
+    "docs"
+  ],
+  "excludeFolders": [
+    "dist",
+    "build",
+    "__pycache__"
+  ],
+  "rules": [
+    "Use exact Decimal / Fraction arithmetic for all monetary and cadastral computations.",
+    "Never upload private clinical or financial records to external third-party servers.",
+    "Verify every change with python -m unittest discover -s tests -v."
+  ]
+}

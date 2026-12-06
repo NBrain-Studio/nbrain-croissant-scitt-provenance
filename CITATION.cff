@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software in research or production, please cite it as below."
+type: software
+title: "NBrain MLCommons Croissant 1.1 (W3C PROV-O), IETF SCITT & HTTP 402 (x402) Provenance Kit + MCP"
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain Unified Ecosystem (nbra.in)"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "MIT"
+repository-code: "https://github.com/NBrain-Studio/nbrain-croissant-scitt-provenance"
+url: "https://nbra.in/"
+references:
+  - type: article
+    title: "Nabd Masr (Nadeem_CXR V8 SOTA): Calibrated 14-Pathology Clinical Chest X-Ray Localization"
+    doi: "10.5281/zenodo.24861741"
+  - type: software
+    title: "nbrain-arabic-deterministic-rag v1.0.0"
+    doi: "10.5281/zenodo.24880630"
